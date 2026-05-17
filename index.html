@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-wrapper">
+      <h1 class="logo">MovieHub</h1>
+
+      <nav class="site-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="#">Movies</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-tag">Welcome to MovieHub</p>
+        <h2>Discover Popular Movies, New Releases, and Top Rated Stories</h2>
+        <p>
+          Explore the best films, read short descriptions, and enjoy a modern movie website experience.
+        </p>
+        <div class="hero-buttons">
+          <a href="#movies" class="btn btn-primary">Explore Movies</a>
+          <a href="#top10" class="btn btn-secondary">Top 10 Movies</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="main-content" id="movies">
+      <div class="add-movie-box">
+    <h2>Add New Movie</h2>
+
+    <input type="text" id="movieTitle" placeholder="Movie title">
+    <input type="text" id="movieGenre" placeholder="Genre">
+    <input type="text" id="movieImage" placeholder="Image URL">
+
+    <button onclick="addMovie()">Add Movie</button>
+</div>
+      <div class="container content-grid">
+
+        <div class="movies-section">
+          <div class="section-heading">
+            <p class="small-title">Featured Collection</p>
+            <h2>Popular and New Movies</h2>
+          </div>
+
+          <div class="movie-grid" id="movieGrid">
+
+            <article class="movie-card">
+              <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=80" alt="Galactic Horizon poster">
+                <span>SCI-FI</span>
+              </div>
+              <div class="movie-info">
+                <h3>Galactic Horizon</h3>
+                <p class="movie-meta">2026 • Adventure • 8.9 Rating</p>
+                <p>
+                  A breathtaking space journey that follows a fearless crew exploring mysterious planets beyond the galaxy.
+                </p>
+                <a href="#" class="card-link">View Details</a>
+              </div>
+            </article>
+
+            <article class="movie-card">
+              <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="Echoes of Time poster">
+                <span>DRAMA</span>
+              </div>
+              <div class="movie-info">
+                <h3>Echoes of Time</h3>
+                <p class="movie-meta">2026 • Drama • 8.7 Rating</p>
+                <p>
+                  A moving story about memory, love, and second chances that changes the lives of two strangers forever.
+                </p>
+                <a href="#" class="card-link">View Details</a>
+              </div>
+            </article>
+
+            <article class="movie-card">
+              <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80" alt="Shadow Chase poster">
+                <span>ACTION</span>
+              </div>
+              <div class="movie-info">
+                <h3>Shadow Chase</h3>
+                <p class="movie-meta">2025 • Action • 8.5 Rating</p>
+                <p>
+                  A fast-paced action film with secret missions, intense chases, and a hero racing against time.
+                </p>
+                <a href="#" class="card-link">View Details</a>
+              </div>
+            </article>
+
+            <article class="movie-card">
+              <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=900&q=80" alt="Kingdom of Ashes poster">
+                <span>FANTASY</span>
+              </div>
+              <div class="movie-info">
+                <h3>Kingdom of Ashes</h3>
+                <p class="movie-meta">2026 • Fantasy • 9.1 Rating</p>
+                <p>
+                  In a magical world of fire and legends, a young warrior must protect the last kingdom from darkness.
+                </p>
+                <a href="#" class="card-link">View Details</a>
+              </div>
+            </article>
+
+            <article class="movie-card">
+              <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=80" alt="Midnight in Paris poster">
+                <span>ROMANCE</span>
+              </div>
+              <div class="movie-info">
+                <h3>Midnight in Paris</h3>
+                <p class="movie-meta">2025 • Romance • 8.3 Rating</p>
+                <p>
+                  A romantic story filled with beautiful city lights, unforgettable moments, and emotional choices.
+                </p>
+                <a href="#" class="card-link">View Details</a>
+              </div>
+            </article>
+
+            <article class="movie-card">
+              <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=900&q=80" alt="Silent Evidence poster">
+                <span>THRILLER</span>
+              </div>
+              <div class="movie-info">
+                <h3>Silent Evidence</h3>
+                <p class="movie-meta">2026 • Thriller • 8.8 Rating</p>
+                <p>
+                  A suspenseful investigation begins after hidden secrets are uncovered in a quiet and mysterious town.
+                </p>
+                <a href="#" class="card-link">View Details</a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <aside class="top-movies" id="top10">
+          <div class="top-box">
+            <p class="small-title">Weekly Ranking</p>
+            <h2>Top 10 Movies</h2>
+
+            <ol class="top-list">
+              <li><span>1</span> Kingdom of Ashes</li>
+              <li><span>2</span> Galactic Horizon</li>
+              <li><span>3</span> Silent Evidence</li>
+              <li><span>4</span> Echoes of Time</li>
+              <li><span>5</span> Shadow Chase</li>
+              <li><span>6</span> Crimson Sky</li>
+              <li><span>7</span> Midnight in Paris</li>
+              <li><span>8</span> Lost Signal</li>
+              <li><span>9</span> The Final Note</li>
+              <li><span>10</span> Dreamline</li>
+            </ol>
+          </div>
+
+          <div class="mini-banner">
+            <h3>Movie of the Week</h3>
+            <p>Kingdom of Ashes</p>
+            <span>Epic fantasy adventure with magic, action, and unforgettable visuals.</span>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrapper">
+      <p>&copy; 2026 MovieHub. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
